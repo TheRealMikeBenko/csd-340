@@ -1,0 +1,81 @@
+<!--
+	Michael Benko
+	2026-12-3
+	CSD340-302E Web Development with HTML and CSS (2273-DD)
+	Module 9.3 Assignment
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSD 340 Web Development with HTML and CSS</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Assignment 9.3: JavaScript - Part 1">
+    <meta name="keywords" content="HTML, CSS, CSD340">
+    <meta name="author" content="Michael Benko">
+	<link rel="stylesheet" href="Benko_Mod9_3.css">
+    <script>
+        var firstWord = "Florida";
+        var secondWord = "Analyst";
+        var thirdWord = "drywall";
+        var fourthWord = "VW Beetle";
+    </script>
+</head> 
+<body>
+    <div id="container">
+        <h1>Assignment 9.3: JavaScript - Part 1</h1>
+        <h2>A Short Introduction</h2>
+        <p class="intro">
+            I currently live in <span id="word1">_______</span>. I am not originally from here, 
+            but I have lived here most of my life. Over the years, I’ve had a mix of experiences 
+            that shaped who I am, from a short time in the military to school and working hard to 
+            take care of a family. I am always trying to plan and prepare for a better future.
+        </p>
+        <p>
+            I have spent most of my career in IT in a user support role, but I have been an IT Inventory 
+            <span id="word2">_______</span> for the past few years, maintaining the company’s CMDB, which 
+            involves automating tasks and maintaining data quality. I’m also working toward my degree in 
+            Software Development, balancing coursework with everyday responsibilities. Technology has 
+            always been a constant in my life, and I enjoy learning new tools and improving processes.
+        </p>
+        <p>
+            Outside of work and school, I have been trying to help my son with the administrative side 
+            of his <span id="word3">_______</span> repair business. His business is new, and he is not 
+            very tech‑savvy. I have been helping him set up a website and anything else that requires a 
+            computer. I’m sure this class will help me improve the very basic site that I already have set up for him.
+        </p>
+        <p>
+            In my free time, I enjoy hobbies that let me slow down and focus. Genealogy is one of my 
+            long‑term interests, and I enjoy solving the mysteries of my family’s roots. I also enjoy 
+            working on my classic <span id="word4">_________</span> and brewing my own beer.
+        </p>
+        <div class="button-container">
+            <button type="button"
+                onclick="document.getElementById('word1').innerHTML=firstWord;">
+                Florida
+            </button>
+
+            <button type="button"
+                onclick="document.getElementById('word2').innerHTML=secondWord;">
+                Analyst
+            </button>
+
+            <button type="button"
+                onclick="document.getElementById('word3').innerHTML=thirdWord;">
+                Drywall
+            </button>
+
+            <button type="button"
+                onclick="document.getElementById('word4').innerHTML=fourthWord;">
+                VW Beetle
+            </button>
+        </div>
+        <hr />
+        <address>
+            <p><a href="https://www.bellevue.edu" target="_blank">Bellevue University</a></p>
+            <p>1000 Galvin Road South</p>
+            <p>Bellevue, NE 68005</p>
+        </address>
+    </div>
+</body> 
+</html>
