@@ -1,0 +1,49 @@
+<!--
+	Michael Benko
+	2026-12-13
+	CSD340-302E Web Development with HTML and CSS (2273-DD)
+	Module 10.3 Assignment
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSD 340 Web Development with HTML and CSS</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Assignment 10.3: JavaScript - Part 2">
+    <meta name="keywords" content="HTML, CSS, CSD340">
+    <meta name="author" content="Michael Benko">
+	<link rel="stylesheet" href="Benko_Mod10_3.css">
+    <script>
+      function displayImage(imageFile){
+        var largerImage = document.getElementById("mainImage");
+        var newNode = document.createElement("img");
+        newNode.id = "mainImage";
+        newNode.src = imageFile;
+        newNode.alt = "Large Image";
+        newNode.className = "mainImage";
+        newNode.style.width = "100%";
+        newNode.style.height = "auto";
+        largerImage.parentNode.replaceChild(newNode, largerImage);
+        
+      }
+    </script>
+</head> 
+<body>
+    <div id="container">
+        <h1>Assignment 10.3: JavaScript - Part 2</h1>
+        <div>
+            <a href="#" onclick="displayImage('Clown.jpeg');">
+                <img id="mainImage" src="Puppy.jpg" alt="Puppy">
+            </a>
+            <p class="click">Click the image to change.</p>
+        </div>
+        <hr>
+        <address>
+            <p><a href="https://www.bellevue.edu" target="_blank">Bellevue University</a></p>
+            <p>1000 Galvin Road South</p>
+            <p>Bellevue, NE 68005</p>
+        </address>
+    </div>
+</body> 
+</html>
